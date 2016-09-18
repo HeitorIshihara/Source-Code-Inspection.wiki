@@ -1,11 +1,11 @@
 
 
 
-[BOIA](http://cdn-img.easyicon.net/png/5672/567297.gif)
+![](http://cdn-img.easyicon.net/png/5672/567297.gif)
 # THE TICKET MACHINE PROJECT                 
 ***
 
-[ola](https://github.com/HeitorIshihara/Source-Code-Inspection/wiki#boia)
+[BOIA](https://github.com/HeitorIshihara/Source-Code-Inspection/wiki#boia)
 <ol>
 <li><a href="#what">O que é o Ticket Machine</a></li>
 <li><a href="#purpose">Para que o Ticket Machine serve?</a></li>
