@@ -1,10 +1,7 @@
-<html>
-<head>
-</head>
-<body>
 
-![](http://www.free-icons-download.net/images/automatic-ticket-machine-icon-49708.png)  <p style="left:500px;">ola</p>
 
+<img src="http://www.free-icons-download.net/images/automatic-ticket-machine-icon-49708.png">
+# # # oi                       
 ***
 
 
@@ -19,6 +16,4 @@
 <li><a href="#how">Diagramas de Sequência</a></li>
 </ol>
  
-</body>
-</html>
-                                                                                    
+                                                                            
