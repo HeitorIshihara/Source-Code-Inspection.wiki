@@ -1,7 +1,8 @@
 
 
-<img src="http://www.free-icons-download.net/images/automatic-ticket-machine-icon-49708.png">
-# # # oi                       
+
+![](http://cdn-img.easyicon.net/png/5672/567297.gif)
+# THE TICKET MACHINE PROJECT                 
 ***
 
 
@@ -15,5 +16,16 @@
 <li><a href="#how">Diagramas de Classes</a></li>
 <li><a href="#how">Diagramas de Sequência</a></li>
 </ol>
- 
+
+
+sdfsdf
+sdfsdf
+
+
+
+
+
+
+
+<p id="what">boia</p>
                                                                             
