@@ -3,7 +3,7 @@
 </head>
 <body>
 
-![](http://www.free-icons-download.net/images/automatic-ticket-machine-icon-49708.png)  <h1 style="float:right">THE TICKET MACHINE</h1>
+![](http://www.free-icons-download.net/images/automatic-ticket-machine-icon-49708.png)  <p style="left:500px;">ola</p>
 
 ***
 
