@@ -5,7 +5,7 @@
 # THE TICKET MACHINE PROJECT                 
 ***
 
-[BOIA](https://github.com/HeitorIshihara/Source-Code-Inspection/wiki#boia)
+[BOIA](https://github.com/HeitorIshihara/Source-Code-Inspection/wiki)
 <ol>
 <li><a href="#what">O que é o Ticket Machine</a></li>
 <li><a href="#purpose">Para que o Ticket Machine serve?</a></li>
