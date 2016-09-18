@@ -1,5 +1,3 @@
 # TICKET MACHINE
 
-***
-1. oi
-2. oi
+                                                                                          [ola](http://moodle.mackenzie.br/moodle/mod/assign/view.php?id=558330)
