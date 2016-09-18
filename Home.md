@@ -2,7 +2,11 @@
 <head>
 </head>
 <body>
-O projeto Ticket Machine feito em Java, é um software de venda de bilhetes, capaz de fornecer bilhetes de forma rápida e eficiente,
+
+![](http://www.free-icons-download.net/images/automatic-ticket-machine-icon-49708.png)  <h1 style="float:right">THE TICKET MACHINE</h1>
+
+***
+
 
 <ol>
 <li><a href="#what">O que é o Ticket Machine</a></li>
